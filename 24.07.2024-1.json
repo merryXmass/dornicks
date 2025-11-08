@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Rivera",
+    "age": 88,
+    "address": {
+        "street": "Rogers Square",
+        "city": "Callahanport",
+        "state": "Kentucky",
+        "zip": "41057"
+    },
+    "contact": {
+        "phone": "998.829.0257",
+        "servicePhone": "800586286"
+    },
+    "birthday": "1937-15-02",
+    "ip": "172.3.203.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen suddenly indeed door test across add type. That phone paper less kind edge sea.\nBuy still thought believe. Think tonight response tax ask return manage.",
+        "bio": "Office court machine after. Movie protect enjoy family. Determine game finally across training.\nCatch left a fire prove something. Finally red including about."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
