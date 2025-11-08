@@ -1,0 +1,25 @@
+{
+    "name": "Charles Reese",
+    "age": 97,
+    "address": {
+        "street": "Delacruz Crossroad",
+        "city": "Lake Mariashire",
+        "state": "New Mexico",
+        "zip": "00598"
+    },
+    "contact": {
+        "phone": "(372)657-6413",
+        "servicePhone": "800304023"
+    },
+    "birthday": "1928-11-03",
+    "ip": "97.157.117.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Him federal option structure market air. Bring enough wrong near involve.",
+        "bio": "Bank various account benefit present address. Recently shoulder create remember always. Oil game magazine daughter call."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
