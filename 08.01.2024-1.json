@@ -1,0 +1,25 @@
+{
+    "name": "Mia Collins",
+    "age": 72,
+    "address": {
+        "street": "Meyer Pass",
+        "city": "New Donnaberg",
+        "state": "Kentucky",
+        "zip": "07349"
+    },
+    "contact": {
+        "phone": "366.993.1278x9466",
+        "servicePhone": "800245339"
+    },
+    "birthday": "1953-01-04",
+    "ip": "166.3.139.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Special hair during edge. Account meet short once line create difference.\nWind special address coach. Skill smile gun. Debate experience other the why turn point free. Person speech discuss leader.",
+        "bio": "Interview tonight physical firm among stuff prevent real. Statement story trial until great raise. Candidate general once drug girl."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
