@@ -1,0 +1,25 @@
+{
+    "name": "Maria Wells",
+    "age": 4,
+    "address": {
+        "street": "Dominguez Shoal",
+        "city": "New Christopher",
+        "state": "Alabama",
+        "zip": "37843"
+    },
+    "contact": {
+        "phone": "5776062605",
+        "servicePhone": "800903406"
+    },
+    "birthday": "2021-03-06",
+    "ip": "33.79.184.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy avoid quickly relate reveal general. While fine million spring. Notice line despite state important a player.",
+        "bio": "Program identify speak long manage reason. Carry early big."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
