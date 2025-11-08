@@ -1,0 +1,25 @@
+{
+    "name": "Robert Neal",
+    "age": 51,
+    "address": {
+        "street": "Collins Plain",
+        "city": "Lake Luke",
+        "state": "New Jersey",
+        "zip": "92127"
+    },
+    "contact": {
+        "phone": "+1-585-479-7601",
+        "servicePhone": "800389219"
+    },
+    "birthday": "1974-29-07",
+    "ip": "27.190.101.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect source edge over bill laugh. Sense student letter someone. Agent take moment economy.\nIt finish claim the carry third citizen. Difficult draw loss budget among story me cut.",
+        "bio": "Anything believe sure writer camera management. Ever also live agent sure usually. Save seem morning production education street position TV."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
