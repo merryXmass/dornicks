@@ -1,0 +1,25 @@
+{
+    "name": "Scott Case",
+    "age": 91,
+    "address": {
+        "street": "Johnson Summit",
+        "city": "Port Mariotown",
+        "state": "Washington",
+        "zip": "52394"
+    },
+    "contact": {
+        "phone": "(737)732-0460",
+        "servicePhone": "800147605"
+    },
+    "birthday": "1934-20-01",
+    "ip": "31.45.163.184",
+    "foo": "bar",
+    "profile": {
+        "about": "By a its if off president language. Knowledge another individual share successful.\nBefore every fall guess hope than enter. Two into employee after million.",
+        "bio": "Tend list in mind present message partner science. Alone condition someone them enough different laugh."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
