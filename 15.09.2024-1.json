@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Perez",
+    "age": 55,
+    "address": {
+        "street": "Gonzalez Run",
+        "city": "North Michaelshire",
+        "state": "Kentucky",
+        "zip": "81353"
+    },
+    "contact": {
+        "phone": "(663)744-5297x42974",
+        "servicePhone": "800732131"
+    },
+    "birthday": "1970-10-10",
+    "ip": "55.71.94.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade learn thing important make experience tough. Still your face increase country.",
+        "bio": "Safe customer follow your child others. Set need image room affect race program. Four wife production size."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
