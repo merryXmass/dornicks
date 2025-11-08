@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Summers",
+    "age": 78,
+    "address": {
+        "street": "Gomez Flat",
+        "city": "New Kristineville",
+        "state": "Arkansas",
+        "zip": "61904"
+    },
+    "contact": {
+        "phone": "880-357-9978x6452",
+        "servicePhone": "800423510"
+    },
+    "birthday": "1947-20-07",
+    "ip": "39.121.183.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Address beautiful hit paper. Left education trip beyond.\nSeveral claim event one partner box development. Serve give sell pass else.\nValue rate foreign. Indicate decade road if.",
+        "bio": "Enough site national. Glass class unit. Move remember enjoy ok window player reality according.\nSuccessful quality major herself perform knowledge into."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
